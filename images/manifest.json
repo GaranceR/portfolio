@@ -533,58 +533,6 @@
    11920
   ]
  },
- "messagerie/bg-01.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=0, text removed (HTML on top)"
- },
- "messagerie/bg-02.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=2000, text removed (HTML on top)"
- },
- "messagerie/bg-03.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=4000, text removed (HTML on top)"
- },
- "messagerie/bg-04.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=6000, text removed (HTML on top)"
- },
- "messagerie/bg-05.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=8000, text removed (HTML on top)"
- },
- "messagerie/bg-06.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=10000, text removed (HTML on top)"
- },
- "messagerie/bg-07.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=12000, text removed (HTML on top)"
- },
- "messagerie/bg-08.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=14000, text removed (HTML on top)"
- },
- "messagerie/bg-09.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=16000, text removed (HTML on top)"
- },
- "messagerie/bg-10.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=18000, text removed (HTML on top)"
- },
- "messagerie/bg-11.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=20000, text removed (HTML on top)"
- },
- "messagerie/bg-12.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=22000, text removed (HTML on top)"
- },
- "messagerie/bg-13.png": {
-  "figma_node": "264:61275",
-  "note": "page background tile from y=24000, text removed (HTML on top)"
- },
  "messagerie/visual-01.png": {
   "figma_node": "264:61275 page crop",
   "page_box": [
