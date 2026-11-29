@@ -1,0 +1,26 @@
+/* ---------- Études de cas Optisantis (Services, Salariés, Messagerie) ---------- */
+.topbar--sm { --pt: 64px; }
+
+.opt { width: 1416px; display: flex; flex-direction: column; gap: 136px; padding: 80px 0 144px; zoom: var(--z, 1); overflow: hidden; }
+.opt-group { display: flex; flex-direction: column; }
+.opt-band { background: var(--light-blue); padding: 64px 112px 56px; display: flex; flex-direction: column; align-items: flex-start; }
+.opt-band > .t-title, .opt-band > p { width: 100%; }
+
+.ink { color: #000614; opacity: .85; }        /* Black #000614 à 85 % */
+.teal { color: #006f80; }                     /* colors/primary-local */
+.semi { font-weight: 600; }
+.pre { white-space: pre-wrap; }
+/* Title Section 2 : Manrope Bold 24 / 1.25 / -1.5% */
+.t-title2 { font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -0.36px; }
+
+.opt-company { display: flex; flex-direction: column; gap: 32px; }
+.opt-facts { display: flex; flex-direction: column; gap: 24px; }
+.company { display: flex; align-items: stretch; }
+.company img { width: 44px; height: 44px; border-radius: 16px; }
+.company span { display: flex; align-items: center; padding: 0 16px; font-size: 18px; font-weight: 700; line-height: 1.5; letter-spacing: -0.27px; }
+
+/* Chiffres clés */
+.kpis { display: flex; justify-content: center; gap: 80px; width: 100%; text-align: center; }
+.kpi { width: 209px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.kpi .t-title { color: #006f80; opacity: .85; }
+.kpi .t-body { color: #000614; opacity: .85; }

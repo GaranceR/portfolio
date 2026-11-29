@@ -1,0 +1,1102 @@
+{
+ "home/photo-garance.png": {
+  "figma_node": "9:93",
+  "size": [
+   305,
+   305
+  ],
+  "note": ""
+ },
+ "home/card-messagerie.png": {
+  "figma_node": "214:53984",
+  "size": [
+   698,
+   403
+  ],
+  "note": ""
+ },
+ "home/card-salaries.png": {
+  "figma_node": "211:53892",
+  "size": [
+   698,
+   465
+  ],
+  "note": "crop shadow margin"
+ },
+ "home/card-garanties.png": {
+  "figma_node": "764:171434",
+  "size": [
+   236,
+   480
+  ],
+  "note": ""
+ },
+ "home/card-prevention.png": {
+  "figma_node": "764:171433",
+  "size": [
+   234,
+   480
+  ],
+  "note": ""
+ },
+ "home/card-zenchef.png": {
+  "figma_node": "214:53961",
+  "size": [
+   701,
+   465
+  ],
+  "note": "crop shadow margin"
+ },
+ "home/card-sparklee-guide.png": {
+  "figma_node": "758:55295",
+  "size": [
+   230,
+   472
+  ],
+  "note": ""
+ },
+ "home/card-sparklee-iphone.png": {
+  "figma_node": "758:55296",
+  "size": [
+   230,
+   472
+  ],
+  "note": ""
+ },
+ "home/logo-optisantis.png": {
+  "figma_node": "thumbnail 211:53898 crop",
+  "size": [
+   44,
+   44
+  ],
+  "note": ""
+ },
+ "home/logo-zenchef.png": {
+  "figma_node": "thumbnail 211:53902 crop",
+  "size": [
+   44,
+   44
+  ],
+  "note": ""
+ },
+ "home/logo-sparklee.png": {
+  "figma_node": "thumbnail 742:56281 crop",
+  "size": [
+   44,
+   44
+  ],
+  "note": ""
+ },
+ "zenchef/illu-apps.png": {
+  "figma_node": "221:53331",
+  "size": [
+   450,
+   667
+  ],
+  "note": ""
+ },
+ "zenchef/notion-databases.png": {
+  "figma_node": "6:478",
+  "size": [
+   1192,
+   796
+  ],
+  "note": ""
+ },
+ "zenchef/notion-logo.png": {
+  "figma_node": "221:53284",
+  "size": [
+   179,
+   179
+  ],
+  "note": ""
+ },
+ "zenchef/logo-zenchef-116.png": {
+  "figma_node": "221:53363",
+  "size": [
+   116,
+   116
+  ],
+  "note": ""
+ },
+ "zenchef/logo-zenchef-136.png": {
+  "figma_node": "6:549",
+  "size": [
+   136,
+   136
+  ],
+  "note": ""
+ },
+ "sparklee/logo-stacked.png": {
+  "figma_node": "742:56262",
+  "size": [
+   324,
+   287
+  ],
+  "note": ""
+ },
+ "sparklee/website-collage.png": {
+  "figma_node": "2:25",
+  "size": [
+   1416,
+   785
+  ],
+  "note": ""
+ },
+ "sparklee/phone-guide-lyon.png": {
+  "figma_node": "752:55421",
+  "size": [
+   383,
+   785
+  ],
+  "note": ""
+ },
+ "sparklee/notion-user-research.png": {
+  "figma_node": "2:32",
+  "size": [
+   686,
+   434
+  ],
+  "note": ""
+ },
+ "sparklee/notion-logo-79.png": {
+  "figma_node": "2:37",
+  "size": [
+   79,
+   79
+  ],
+  "note": ""
+ },
+ "sparklee/phone-explore.png": {
+  "figma_node": "752:55241",
+  "size": [
+   383,
+   785
+  ],
+  "note": ""
+ },
+ "sparklee/phone-guide-lyon-mint.png": {
+  "figma_node": "752:55416",
+  "size": [
+   383,
+   785
+  ],
+  "note": ""
+ },
+ "sparklee/wireframes.png": {
+  "figma_node": "752:55481",
+  "size": [
+   669,
+   477
+  ],
+  "note": ""
+ },
+ "sparklee/logo-exploration.png": {
+  "figma_node": "2:48 crop",
+  "size": [
+   790,
+   425
+  ],
+  "note": ""
+ },
+ "sparklee/logo-horizontal.png": {
+  "figma_node": "2:62",
+  "size": [
+   488,
+   142
+  ],
+  "note": ""
+ },
+ "sparklee/mascot-exploration.png": {
+  "figma_node": "2:75 crop",
+  "size": [
+   835,
+   390
+  ],
+  "note": ""
+ },
+ "sparklee/mascot.png": {
+  "figma_node": "2:93",
+  "size": [
+   360,
+   356
+  ],
+  "note": ""
+ },
+ "sparklee/logo-pin-138.png": {
+  "figma_node": "2:94",
+  "size": [
+   138,
+   138
+  ],
+  "note": ""
+ },
+ "services/mes-garanties-hero.png": {
+  "figma_node": "706:55457 (clipped by frame, incl. shadow)",
+  "size": [
+   684,
+   542
+  ],
+  "note": ""
+ },
+ "services/onboarding-mobile-screens.png": {
+  "figma_node": "706:55478",
+  "size": [
+   1192,
+   429
+  ],
+  "note": ""
+ },
+ "services/onboarding-desktop.png": {
+  "figma_node": "9:127",
+  "size": [
+   973,
+   658
+  ],
+  "note": ""
+ },
+ "services/template-card.png": {
+  "figma_node": "706:55503 crop",
+  "size": [
+   305,
+   660
+  ],
+  "note": ""
+ },
+ "services/arrow-template.png": {
+  "figma_node": "706:55503 crop",
+  "size": [
+   170,
+   130
+  ],
+  "note": ""
+ },
+ "services/mes-garanties-before.png": {
+  "figma_node": "722:55651",
+  "size": [
+   849,
+   574
+  ],
+  "note": ""
+ },
+ "services/mes-garanties-after.png": {
+  "figma_node": "706:55621",
+  "size": [
+   979,
+   638
+  ],
+  "note": ""
+ },
+ "services/design-system-card.png": {
+  "figma_node": "706:55557",
+  "size": [
+   505,
+   680
+  ],
+  "note": ""
+ },
+ "services/mobile-garanties.png": {
+  "figma_node": "706:55572",
+  "size": [
+   320,
+   664
+  ],
+  "note": ""
+ },
+ "services/impact-sparkle.svg": {
+  "figma_node": "706:55259",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/hero-employee-list.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   760,
+   180,
+   1416,
+   740
+  ]
+ },
+ "salaries/existing-platform.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   990,
+   1316,
+   1705
+  ]
+ },
+ "salaries/user-anne.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   152,
+   2197,
+   310,
+   2355
+  ]
+ },
+ "salaries/user-anthony.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   391,
+   2197,
+   549,
+   2355
+  ]
+ },
+ "salaries/user-marjorie.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   629,
+   2197,
+   787,
+   2355
+  ]
+ },
+ "salaries/user-stephane.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   867,
+   2197,
+   1025,
+   2355
+  ]
+ },
+ "salaries/user-nawal.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   1106,
+   2197,
+   1264,
+   2355
+  ]
+ },
+ "salaries/underline-key-insights.svg": {
+  "figma_node": "118:53464",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/quote-open.svg": {
+  "figma_node": "225:53536",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/quote-close.svg": {
+  "figma_node": "225:53539",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/underlines-problem.svg": {
+  "figma_node": "231:53557 + 120:55729",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/arrow-loop.svg": {
+  "figma_node": "115:53423",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/underline-wireframes.svg": {
+  "figma_node": "118:53430",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/wireframe-1.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   4055,
+   760,
+   4415
+  ]
+ },
+ "salaries/wireframe-2.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   4475,
+   760,
+   4830
+  ]
+ },
+ "salaries/version-1.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   5130,
+   885,
+   5855
+  ]
+ },
+ "salaries/icon-cross.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   912,
+   5466,
+   948,
+   5502
+  ]
+ },
+ "salaries/version-1-2.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   5960,
+   885,
+   6665
+  ]
+ },
+ "salaries/icon-check.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   912,
+   6352,
+   948,
+   6388
+  ]
+ },
+ "salaries/icon-warning.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   912,
+   6465,
+   948,
+   6501
+  ]
+ },
+ "salaries/version-2.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   6870,
+   1316,
+   7725
+  ]
+ },
+ "salaries/circle-4-5.svg": {
+  "figma_node": "118:53475",
+  "note": "SVG vectoriel exporté de Figma (fonds de l’export retirés), cadre identique à l’ancien PNG"
+ },
+ "salaries/version-mobile.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   8360,
+   1316,
+   8840
+  ]
+ },
+ "salaries/impact-sparkle.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   1125,
+   9025,
+   1240,
+   9110
+  ]
+ },
+ "salaries/more-1.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   9805,
+   1045,
+   10290
+  ]
+ },
+ "salaries/more-2.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   370,
+   10350,
+   1316,
+   10835
+  ]
+ },
+ "salaries/more-3.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   100,
+   10895,
+   1316,
+   11375
+  ]
+ },
+ "salaries/arrow-more-4.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   228,
+   11616,
+   314,
+   11700
+  ]
+ },
+ "salaries/more-4.png": {
+  "figma_node": "255:59520 page crop",
+  "page_box": [
+   370,
+   11440,
+   1316,
+   11920
+  ]
+ },
+ "messagerie/bg-01.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=0, text removed (HTML on top)"
+ },
+ "messagerie/bg-02.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=2000, text removed (HTML on top)"
+ },
+ "messagerie/bg-03.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=4000, text removed (HTML on top)"
+ },
+ "messagerie/bg-04.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=6000, text removed (HTML on top)"
+ },
+ "messagerie/bg-05.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=8000, text removed (HTML on top)"
+ },
+ "messagerie/bg-06.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=10000, text removed (HTML on top)"
+ },
+ "messagerie/bg-07.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=12000, text removed (HTML on top)"
+ },
+ "messagerie/bg-08.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=14000, text removed (HTML on top)"
+ },
+ "messagerie/bg-09.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=16000, text removed (HTML on top)"
+ },
+ "messagerie/bg-10.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=18000, text removed (HTML on top)"
+ },
+ "messagerie/bg-11.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=20000, text removed (HTML on top)"
+ },
+ "messagerie/bg-12.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=22000, text removed (HTML on top)"
+ },
+ "messagerie/bg-13.png": {
+  "figma_node": "264:61275",
+  "note": "page background tile from y=24000, text removed (HTML on top)"
+ },
+ "messagerie/visual-01.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   1050,
+   156,
+   1344,
+   824
+  ]
+ },
+ "messagerie/visual-02.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   752,
+   179,
+   1023,
+   377
+  ]
+ },
+ "messagerie/visual-03.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   793,
+   505,
+   1023,
+   702
+  ]
+ },
+ "messagerie/visual-04.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   303,
+   1003,
+   1113,
+   1257
+  ]
+ },
+ "messagerie/visual-08.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   890,
+   2217,
+   967,
+   2298
+  ]
+ },
+ "messagerie/visual-12.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   2388,
+   140,
+   2417
+  ]
+ },
+ "messagerie/visual-14.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   2493,
+   140,
+   2522
+  ]
+ },
+ "messagerie/visual-15.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   426,
+   2702,
+   503,
+   2783
+  ]
+ },
+ "messagerie/visual-27.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   3471,
+   140,
+   3500
+  ]
+ },
+ "messagerie/visual-28.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   3541,
+   140,
+   3570
+  ]
+ },
+ "messagerie/visual-35.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   869,
+   3885,
+   897,
+   3914
+  ]
+ },
+ "messagerie/visual-38.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   869,
+   3955,
+   897,
+   3984
+  ]
+ },
+ "messagerie/visual-44.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   4495,
+   1272,
+   5078
+  ]
+ },
+ "messagerie/visual-45.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   117,
+   5344,
+   708,
+   5843
+  ]
+ },
+ "messagerie/visual-46.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   515,
+   5900,
+   1299,
+   6370
+  ]
+ },
+ "messagerie/visual-47.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   338,
+   6187,
+   402,
+   6195
+  ]
+ },
+ "messagerie/visual-48.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   341,
+   6209,
+   470,
+   6354
+  ]
+ },
+ "messagerie/visual-52.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   302,
+   6965,
+   405,
+   6998
+  ]
+ },
+ "messagerie/visual-55.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   448,
+   7324,
+   460,
+   7460
+  ]
+ },
+ "messagerie/visual-63.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   631,
+   8945,
+   785,
+   9012
+  ]
+ },
+ "messagerie/visual-64.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   9061,
+   944,
+   9766
+  ]
+ },
+ "messagerie/visual-65.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   9814,
+   1304,
+   10586
+  ]
+ },
+ "messagerie/visual-66.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   10712,
+   993,
+   11484
+  ]
+ },
+ "messagerie/visual-67.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   393,
+   11532,
+   1304,
+   12304
+  ]
+ },
+ "messagerie/visual-68.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   11702,
+   381,
+   11802
+  ]
+ },
+ "messagerie/visual-69.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   12352,
+   963,
+   13124
+  ]
+ },
+ "messagerie/visual-70.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   113,
+   13274,
+   1365,
+   14336
+  ]
+ },
+ "messagerie/visual-71.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   432,
+   14384,
+   1304,
+   14975
+  ]
+ },
+ "messagerie/visual-72.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   357,
+   15023,
+   1112,
+   15773
+  ]
+ },
+ "messagerie/visual-73.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   15821,
+   964,
+   16412
+  ]
+ },
+ "messagerie/visual-74.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   615,
+   16509,
+   769,
+   16575
+  ]
+ },
+ "messagerie/visual-75.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   556,
+   16624,
+   1272,
+   17274
+  ]
+ },
+ "messagerie/visual-76.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   17322,
+   828,
+   17972
+  ]
+ },
+ "messagerie/visual-77.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   18015,
+   1304,
+   18491
+  ]
+ },
+ "messagerie/visual-78.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   614,
+   18604,
+   770,
+   18671
+  ]
+ },
+ "messagerie/visual-79.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   556,
+   18720,
+   1272,
+   19370
+  ]
+ },
+ "messagerie/visual-80.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   19418,
+   856,
+   20068
+  ]
+ },
+ "messagerie/visual-81.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   615,
+   20165,
+   769,
+   20232
+  ]
+ },
+ "messagerie/visual-82.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   587,
+   20281,
+   1304,
+   20930
+  ]
+ },
+ "messagerie/visual-83.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   20977,
+   828,
+   21628
+  ]
+ },
+ "messagerie/visual-84.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   60,
+   21678,
+   488,
+   21922
+  ]
+ },
+ "messagerie/visual-85.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   520,
+   21725,
+   896,
+   21922
+  ]
+ },
+ "messagerie/visual-86.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   928,
+   21725,
+   1356,
+   21969
+  ]
+ },
+ "messagerie/visual-87.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   482,
+   22083,
+   1366,
+   22950
+  ]
+ },
+ "messagerie/visual-88.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   23001,
+   808,
+   23574
+  ]
+ },
+ "messagerie/visual-89.png": {
+  "figma_node": "264:61275 page crop",
+  "page_box": [
+   112,
+   23772,
+   1304,
+   24367
+  ]
+ },
+ "messagerie/screen-01.png": {
+  "figma_node": "147:53019",
+  "page_box": [
+   112,
+   1875,
+   821,
+   2277
+  ],
+  "note": "drop shadow + radius 4px en CSS"
+ },
+ "messagerie/screen-02.png": {
+  "figma_node": "147:53050",
+  "page_box": [
+   595,
+   2357,
+   1304,
+   2764
+  ],
+  "note": "drop shadow + radius 8px en CSS"
+ },
+ "messagerie/screen-03.png": {
+  "figma_node": "147:53051",
+  "page_box": [
+   112,
+   2844,
+   821,
+   3217
+  ],
+  "note": "drop shadow + radius 8px en CSS"
+ },
+ "messagerie/screen-04.png": {
+  "figma_node": "147:53025",
+  "page_box": [
+   595,
+   3302,
+   1304,
+   3680
+  ],
+  "note": "drop shadow + radius 4px en CSS"
+ },
+ "messagerie/screen-05.png": {
+  "figma_node": "147:53024",
+  "page_box": [
+   112,
+   3760,
+   821,
+   4148
+  ],
+  "note": "drop shadow + radius 4px en CSS"
+ },
+ "messagerie/screen-06.png": {
+  "figma_node": "244:53579",
+  "page_box": [
+   449,
+   6493,
+   712,
+   7243
+  ],
+  "note": "drop shadow + radius 8px en CSS"
+ },
+ "messagerie/screen-07.png": {
+  "figma_node": "244:53580",
+  "page_box": [
+   751,
+   6493,
+   967,
+   6973
+  ],
+  "note": "drop shadow + radius 8px en CSS"
+ },
+ "messagerie/screen-08.png": {
+  "figma_node": "244:53676",
+  "page_box": [
+   458,
+   7324,
+   688,
+   7804
+  ],
+  "note": "drop shadow + radius 8px en CSS"
+ },
+ "messagerie/screen-09.png": {
+  "figma_node": "244:53640",
+  "page_box": [
+   728,
+   7324,
+   958,
+   7804
+  ],
+  "note": "drop shadow + radius 8px en CSS"
+ },
+ "messagerie/architecture.png": {
+  "figma_node": "155:53191",
+  "page_box": [
+   112,
+   8205.54,
+   1304,
+   8697.07
+  ],
+  "note": "image entière, exportée en 2x"
+ }
+}

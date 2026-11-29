@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Optisantis — Improving the discoverability of services · Garance Récalde</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+  <link rel="stylesheet" href="../css/optisantis.css">
+  <style>
+    /* Intro */
+    .sv-intro { display: flex; align-items: center; gap: 88px; height: 518px; padding: 0 112px; position: relative; }
+    .sv-intro .text { width: 544px; flex: none; }
+    .sv-intro .hero { position: absolute; left: 732px; top: -9px; }
+
+    /* Desktop */
+    .sv-desktop .img { display: flex; justify-content: center; padding: 14px 0; }
+    .sv-desktop .img img { width: 973px; height: 658px; margin: -14px; }
+
+    /* Template */
+    .sv-template { position: relative; display: flex; align-items: flex-start; gap: 48px; padding: 0 112px; }
+    .sv-template .text { padding-top: 184px; flex: none; }
+    .sv-template .text p { width: 178px; }
+    .sv-template .img { flex: 1 0 0; display: flex; align-items: center; padding: 0 128px 0 191px; }
+    .sv-template .arrow { position: absolute; left: 255px; top: 355px; }
+
+    /* Insurance coverage */
+    .sv-cov-row { display: flex; align-items: flex-start; gap: 48px; }
+    .sv-cov-row img { margin: -9px -12px -15px -12px; flex: none; }
+    .sv-cov-row .t-body { flex: 1 0 0; align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+
+    /* Updated version */
+    .sv-v2 { position: relative; height: 613.33px; padding: 0 112px; }
+    .sv-v2 .text { width: 228px; padding-top: 88px; }
+    .sv-v2 .shot { position: absolute; left: 337px; top: -9px; }
+    .sv-credit { display: flex; justify-content: flex-end; height: 24px; padding: 0 112px; margin-top: 32px; }
+    .sv-credit a { width: 344px; font-size: 16px; font-weight: 500; line-height: 1.5; letter-spacing: -0.24px; color: #505050; opacity: .85; text-decoration: none; }
+    .sv-credit a:hover { text-decoration: underline; }
+
+    /* Design system */
+    .sv-ds { display: flex; align-items: flex-start; gap: 56px; }
+    .sv-ds .text { flex: 1 0 0; align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+    .sv-ds .text .t-body { max-width: 450px; }
+
+    .sv-mobile { display: flex; justify-content: center; padding: 32px 112px 0; }
+
+    .sv-impact { position: relative; }
+    .sv-impact .sparkle { position: absolute; left: 1120px; top: 45px; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar topbar--sm">
+      <a class="back" href="../index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg>
+        <span>Back to Projects</span>
+      </a>
+    </header>
+
+    <main class="opt">
+      <div class="opt-group" style="gap:128px">
+        <!-- Intro -->
+        <section class="sv-intro">
+          <div class="text">
+            <div class="opt-company">
+              <div class="company"><img src="../images/home/logo-optisantis.png" alt=""><span>Optisantis</span></div>
+              <p class="t-body ink"><b>Role</b>: Product Designer</p>
+            </div>
+            <div style="height:24px"></div>
+            <div class="opt-facts t-body ink">
+              <p><b>Product</b>: <b class="teal">Healthcare insurance app (B2C)</b></p>
+              <p><b>Problem: </b>Not enough adoption by users for recent services added to the application, some of them were hard to locate</p>
+              <p><b>Impact</b>: Improved <b class="teal semi">discoverability</b> of those new services and Increased <b class="teal semi">adoption</b></p>
+            </div>
+          </div>
+          <img class="hero" src="../images/services/mes-garanties-hero.png" alt="Redesigned “Mes garanties” page (desktop)" width="684" height="542">
+        </section>
+
+        <!-- First touchpoint -->
+        <section class="opt-band">
+          <h2 class="t-title teal">First touchpoint</h2>
+          <div style="height:48px"></div>
+          <p class="t-body ink">The first step was to create an onboarding to present the new services.</p>
+          <div style="height:32px"></div>
+          <img src="../images/services/onboarding-mobile-screens.png" alt="Mobile onboarding screens presenting the new services" width="1192" height="429">
+        </section>
+
+        <!-- Desktop -->
+        <section class="sv-desktop" style="padding:0 112px">
+          <div class="img"><img src="../images/services/onboarding-desktop.png" alt="Desktop version of the onboarding" width="973" height="658"></div>
+          <div style="height:40px"></div>
+          <p class="t-body ink" style="text-align:center">Desktop version of the Onboarding</p>
+        </section>
+
+        <!-- Template -->
+        <section class="sv-template">
+          <div class="text">
+            <h3 class="t-title2 teal">Template</h3>
+            <div style="height:32px"></div>
+            <p class="t-body ink">A single <b>auto-layout </b>template to create the 10 screens</p>
+          </div>
+          <div class="img"><img src="../images/services/template-card.png" alt="Master template of an onboarding screen" width="305" height="660"></div>
+          <img class="arrow" src="../images/services/arrow-template.png" alt="" width="170" height="130">
+        </section>
+
+        <!-- Insurance coverage -->
+        <section class="opt-band">
+          <h2 class="t-title teal" style="text-align:center">Insurance coverage</h2>
+          <div style="height:48px"></div>
+          <div class="sv-cov-row">
+            <img src="../images/services/mes-garanties-before.png" alt="Insurance coverage page before the redesign" width="849" height="574">
+            <div class="t-body ink">
+              <p>Since the insurance coverage page is one of the <b>most visited</b> according to <b>data</b>, we decided to <b>highlight</b> the new services on this page. </p>
+              <div class="blank"></div>
+              <p>It was also the opportunity to <b>unify</b> this page according to other changes that had been made in the app.</p>
+            </div>
+          </div>
+          <div style="height:32px"></div>
+          <p class="t-body ink" style="height:27px">The insurance coverage page <b>before</b> any changes</p>
+        </section>
+      </div>
+
+      <!-- Updated version -->
+      <div class="opt-group">
+        <section class="sv-v2">
+          <div class="text">
+            <h3 class="t-title2 teal">Updated version</h3>
+            <div style="height:80px"></div>
+            <ul class="list t-body ink"><li>Highlighting new services with the addition of inserts</li></ul>
+            <div style="height:36px"></div>
+            <ul class="list t-body ink"><li>Card Redesign and Addition to the<br>Design System</li></ul>
+          </div>
+          <img class="shot" src="../images/services/mes-garanties-after.png" alt="Insurance coverage page after the redesign, with service inserts" width="979" height="638">
+        </section>
+        <div class="sv-credit"><a href="https://www.instagram.com/monsieurdalto/" target="_blank" rel="noopener">New illustrations by illustrator @monsieurdalto</a></div>
+      </div>
+
+      <div class="opt-group" style="gap:128px">
+        <!-- Design system -->
+        <section class="opt-band sv-ds" style="flex-direction:row">
+          <img src="../images/services/design-system-card.png" alt="Mini Illustration Card component in the design system" width="505" height="680">
+          <div class="text">
+            <h3 class="t-title2 teal">Addition to the Design System</h3>
+            <div style="height:64px"></div>
+            <p class="t-body" style="color:#000614">Creation of the card in <b class="teal">auto-layout</b> for several needs with its different <b class="teal">versions</b> (desktop, mobile)<br>and the different <b class="teal">states</b> (default, hover, active).</p>
+            <div style="height:72px"></div>
+          </div>
+        </section>
+
+        <!-- Mobile -->
+        <section class="sv-mobile">
+          <img src="../images/services/mobile-garanties.png" alt="Mobile version of the new insurance coverage page" width="320" height="664">
+        </section>
+      </div>
+
+      <!-- Impact -->
+      <section class="opt-band opt-impact sv-impact" style="padding:72px 112px 96px">
+        <img class="sparkle" src="../images/services/impact-sparkle.svg" alt="" width="125" height="95">
+        <h2 class="t-title teal" style="text-align:center">Impact</h2>
+        <div style="height:80px"></div>
+        <p class="t-body ink pre" style="text-align:center"> The (re)design helped improve the <b class="teal">discoverability</b> of those new services and <b class="teal">increase adoption</b>.  <br> As an example: these were the numbers one month after the release:</p>
+        <div style="height:56px"></div>
+        <div class="kpis">
+          <div class="kpi"><p class="t-title">74%</p><p class="t-body" style="width:289px">of the traffic to the “nearby professionals” service came from the insurance coverage page</p></div>
+          <div class="kpi"><p class="t-title">840</p><p class="t-body">teleconsultations<br>were booked</p></div>
+          <div class="kpi"><p class="t-title">180</p><p class="t-body">prevention actions<br>were taken</p></div>
+          <div class="kpi"><p class="t-title">90</p><p class="t-body">appointments made with a home nurse</p></div>
+        </div>
+      </section>
+
+      <p class="t-title teal" style="text-align:center">Thank you for reading!</p>
+    </main>
+  </div>
+  <script>
+    function fit() { document.documentElement.style.setProperty('--z', Math.min(1, document.documentElement.clientWidth / 1416)); }
+    fit(); addEventListener('resize', fit);
+  </script>
+</body>
+</html>

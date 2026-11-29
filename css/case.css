@@ -1,0 +1,23 @@
+/* ---------- Études de cas : styles communs ---------- */
+.case { position: relative; }
+.grey { color: #595959; }          /* colors/gray-aaa-normal-text */
+.blank { height: 27px; }           /* ligne vide de 18px x 1.5 */
+.emoji { font-family: "Open Sans", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-weight: 600; line-height: normal; }
+
+/* Listes à puces (style Figma) */
+.list { margin: 0; padding: 0 0 0 27px; list-style-type: "•  "; }
+.list li { padding: 0; }
+.list .list { padding-left: 27px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1240px) {
+  .case-body { padding-left: 32px !important; padding-right: 32px !important; }
+  .stack-md { flex-direction: column !important; align-items: flex-start !important; height: auto !important; gap: 48px !important; }
+  .stack-md > * { width: 100% !important; max-width: 100%; }
+  .scale-img { width: 100% !important; height: auto !important; }
+}
+@media (max-width: 760px) {
+  .case-body { padding-left: 20px !important; padding-right: 20px !important; }
+  .topbar { --pt: 32px; --pb: 16px; padding-left: 20px; padding-right: 20px; }
+  .t-title { font-size: 28px; }
+}
