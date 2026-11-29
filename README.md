@@ -26,23 +26,6 @@ images/                 Une sous-dossier par page
 images/manifest.json    Pour chaque image : le calque Figma d'origine
 ```
 
-## Mettre le site sur GitHub
-
-```bash
-cd ~/DEV/Portfolio
-git init
-git add .
-git commit -m "Portfolio HTML"
-git branch -M main
-git remote add origin https://github.com/<ton-compte>/<ton-repo>.git
-git push -u origin main
-```
-
-## Mettre le site en ligne
-
-- **Netlify / Vercel / Cloudflare Pages** : connecter le repo (même privé), aucune commande de build, dossier de publication = racine du repo. Gratuit.
-- **GitHub Pages** : gratuit pour un repo public ; pour un repo privé, il faut GitHub Pro.
-
 ## Bon à savoir
 
 - Le design Figma fait 1416 px de large. Sur un écran plus étroit, les pages d'études de cas sont mises à l'échelle automatiquement (petit script en bas de chaque page) ; la page d'accueil et Zenchef se réorganisent en colonne.
