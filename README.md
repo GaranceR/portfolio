@@ -46,6 +46,6 @@ git push -u origin main
 ## Bon à savoir
 
 - Le design Figma fait 1416 px de large. Sur un écran plus étroit, les pages d'études de cas sont mises à l'échelle automatiquement (petit script en bas de chaque page) ; la page d'accueil et Zenchef se réorganisent en colonne.
-- Les images ont été exportées depuis Figma en résolution standard (1x). Pour des images plus nettes sur écran Retina, les ré-exporter en 2x depuis Figma en gardant les mêmes noms de fichiers et les mêmes dimensions d'affichage (voir `images/manifest.json` pour retrouver chaque calque).
+- Les images sont exportées depuis Figma en 2x pour les écrans Retina, et affichées à leur taille Figma via les attributs `width` / `height`. Pour remplacer une image, la ré-exporter en 2x en gardant le même nom de fichier (voir `images/manifest.json` pour retrouver chaque calque). Exception : trois écrans Sparklee (`phone-guide-lyon.png`, `phone-explore.png`, `phone-guide-lyon-mint.png`) sont encore en 1x.
 - Les vidéos du prototype (onboarding desktop, page Garanties mobile) sont des images fixes : remplacer par une balise `<video>` si besoin.
-- Dans les pages Salariés et Messagerie, le texte est en HTML (sélectionnable, lisible par Google) posé sur des images de fond où le texte d'origine a été effacé. Pour modifier un texte, éditer directement le HTML.
+- Dans les pages Salariés et Messagerie, les textes sont en HTML (sélectionnables, lisibles par Google), placés aux coordonnées Figma à côté des images. Pour modifier un texte, éditer directement le HTML.
