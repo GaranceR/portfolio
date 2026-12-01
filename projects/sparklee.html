@@ -7,7 +7,8 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/case.css">
   <style>
-    .sp { position: relative; width: 1416px; height: 7699px; margin-top: 40px; font-family: "Open Sans", sans-serif; color: rgba(0, 0, 0, 0.63); font-size: 18px; line-height: 1.39; zoom: var(--z, 1); }
+    /* Couleur opaque (= noir 63 % sur fond blanc) : une couleur transparente rendrait aussi les emojis transparents. */
+    .sp { position: relative; width: 1416px; height: 7699px; margin-top: 40px; font-family: "Open Sans", sans-serif; color: #5e5e5e; font-size: 18px; line-height: 1.39; zoom: var(--z, 1); }
     .sp section { position: absolute; left: 0; width: 1416px; overflow: hidden; background: var(--white); }
     .sp .abs { position: absolute; }
     .sp b { font-weight: 600; }
@@ -36,7 +37,7 @@
     .sp-d .phone-wrap { width: 708px; flex: none; padding-left: 88px; display: flex; align-items: center; }
 
     /* E — City guides */
-    .sp-e { top: 3129px; height: 1025px; background: #edf6f5 !important; display: flex; align-items: center; gap: 120px; padding: 120px 162px; }
+    .sp-e { top: 3129px; height: 1025px; background: #edf6f5 !important; color: #585b5b; display: flex; align-items: center; gap: 120px; padding: 120px 162px; }
     .sp-e .txt { display: flex; flex-direction: column; gap: 32px; }
     .sp-e h3 { font-size: 22px; font-weight: 700; white-space: nowrap; }
     .sp-e .body { width: 494px; }
